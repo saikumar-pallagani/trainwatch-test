@@ -1,4 +1,125 @@
 {
+ "07231": {
+  "at": 1796030960.809012,
+  "halts": [
+   {
+    "code": "MTM",
+    "day": 1
+   },
+   {
+    "code": "GDV",
+    "day": 1
+   },
+   {
+    "code": "BZA",
+    "day": 1
+   },
+   {
+    "code": "TEL",
+    "day": 1
+   },
+   {
+    "code": "BPP",
+    "day": 1
+   },
+   {
+    "code": "CLX",
+    "day": 1
+   },
+   {
+    "code": "OGL",
+    "day": 1
+   },
+   {
+    "code": "NLR",
+    "day": 1
+   },
+   {
+    "code": "GDR",
+    "day": 1
+   },
+   {
+    "code": "RU",
+    "day": 2
+   },
+   {
+    "code": "KPD",
+    "day": 2
+   },
+   {
+    "code": "JTJ",
+    "day": 2
+   },
+   {
+    "code": "SA",
+    "day": 2
+   },
+   {
+    "code": "ED",
+    "day": 2
+   },
+   {
+    "code": "TUP",
+    "day": 2
+   },
+   {
+    "code": "PTJ",
+    "day": 2
+   },
+   {
+    "code": "PGT",
+    "day": 2
+   },
+   {
+    "code": "TCR",
+    "day": 2
+   },
+   {
+    "code": "AWY",
+    "day": 2
+   },
+   {
+    "code": "ERN",
+    "day": 2
+   },
+   {
+    "code": "KTYM",
+    "day": 2
+   },
+   {
+    "code": "CGY",
+    "day": 2
+   },
+   {
+    "code": "TRVL",
+    "day": 2
+   },
+   {
+    "code": "CNGR",
+    "day": 2
+   },
+   {
+    "code": "MVLK",
+    "day": 2
+   },
+   {
+    "code": "KYJ",
+    "day": 2
+   },
+   {
+    "code": "KPY",
+    "day": 2
+   },
+   {
+    "code": "STKT",
+    "day": 2
+   },
+   {
+    "code": "QLN",
+    "day": 2
+   }
+  ]
+ },
  "07233": {
   "at": 1795601644.4596257,
   "halts": [

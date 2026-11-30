@@ -322,5 +322,14 @@
   "title": "3 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796030957.3512695,
+  "body": "===== ONWARD =====\nNew special trains:\n  07231 MTM QLN  SPL\n\n===== RETURN =====\nTue 22 Dec | 08540 QLN CHE SPECIAL | CNGR->BZA dep 03:27\n   3A: 39 seats (RAC) Rs1840, data 23m old\nTue 22 Dec | 08540 QLN CHE SPECIAL | QLN->BZA dep 02:30\n   3A: 39 seats (RAC) Rs1880, data 1h old\nTue 22 Dec | 08540 QLN CHE SPECIAL | QLN->CHE dep 02:30\n   3A: 39 seats (RAC) Rs2255, data 32m old\n   -> book QLN->CHE on Tue 22 Dec, change boarding point to KTYM, get down at BZA\nSun 20 Dec | 07181 QLN CHZ SPECIAL | KTYM->GNT dep 12:27\n   2A: 16 seats (RAC) Rs2520, data 1h old\n   -> nearby station: KTYM->GNT",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "4 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
  }
 ]
