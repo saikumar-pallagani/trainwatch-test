@@ -430,5 +430,14 @@
   "title": "Seats for all 17",
   "urgent": true,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796135064.991083,
+  "body": "===== RETURN =====\nSun 20 Dec | 07232 QLN MTM SPECIAL | QLN->BZA dep 02:30\n   SL: 291 seats (FULL GROUP) Rs750, data 21m old\nTue 22 Dec | 08540 QLN CHE SPECIAL | KTYM->BZA dep 04:05\n   3A: 64 seats (RAC) Rs1820, data 32m old\nTue 22 Dec | 08540 QLN CHE SPECIAL | CNGR->BZA dep 03:27\n   3A: 64 seats (RAC) Rs1840, data 26m old\nTue 22 Dec | 08540 QLN CHE SPECIAL | QLN->BZA dep 02:30\n   3A: 63 seats (RAC) Rs1880, data 1h old\nTue 22 Dec | 08540 QLN CHE SPECIAL | KTYM->EE dep 04:05\n   3A: 64 seats (RAC) Rs1860, data 32m old\n   -> book KTYM->EE on Tue 22 Dec, get down at BZA\nTue 22 Dec | 08540 QLN CHE SPECIAL | KTYM->RJY dep 04:05\n   3A: 64 seats (RAC) Rs1935, data 32m old\n   -> book KTYM->RJY on Tue 22 Dec, get down at BZA\nTue 22 Dec | 08540 QLN CHE SPECIAL | CNGR->EE dep 03:27\n   3A: 64 seats (RAC) Rs1880, data 32m old\n   -> book CNGR->EE on Tue 22 Dec, get down at BZA\nTue 22 Dec | 08540 QLN CHE SPECIAL | KYJ->BZA dep 03:04\n   3A: 64 seats (RAC) Rs1860, data 46m old\n   -> book KYJ->BZA on Tue 22 Dec, change boarding point to CNGR\n(+3 more on the status page)",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
