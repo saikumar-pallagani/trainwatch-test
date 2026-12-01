@@ -403,5 +403,14 @@
   "title": "5 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796109291.6096127,
+  "body": "===== ONWARD =====\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->QLN dep 18:20\n   2A: 3 seats (partial) Rs2575, data 10m old\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->QLN dep 18:20\n   1A: 12 seats (partial) Rs4030, data 1h old\n\n===== RETURN =====\nSun 20 Dec | 07232 QLN MTM SPECIAL | KTYM->BZA dep 04:05\n   SL: 367 seats (FULL GROUP) Rs720, data 1h old\nSun 20 Dec | 07232 QLN MTM SPECIAL | KTYM->BZA dep 04:05\n   3A: 68 seats (FULL GROUP) Rs1820, data 49m old\nSun 20 Dec | 07232 QLN MTM SPECIAL | KTYM->BZA dep 04:05\n   2A: 73 seats (FULL GROUP) Rs2490, data 7h old\nSun 20 Dec | 07232 QLN MTM SPECIAL | KTYM->BZA dep 04:05\n   1A: 18 seats (FULL GROUP) Rs3890, data 7h old\nSat 19 Dec | 07234 QLN CCT SPECIAL | CNGR->BZA dep 03:27\n   3A: 7 seats (RAC) Rs2065, data 26m old\nTue 22 Dec | 08540 QLN CHE SPECIAL | KTYM->BZA dep 04:05\n   3A: 43 seats (RAC) Rs1820, data 1h old\nMon 21 Dec | 07194 QLN HYB SPECIAL | KTYM->GNT dep 12:27\n   3A: 12 seats (RAC) Rs1840, data 1h old\n   -> nearby station: KTYM->GNT\nMon 21 Dec | 07194 QLN HYB SPECIAL | CNGR->GNT dep 11:50\n   3A: 12 seats (RAC) Rs1880, data 1h old\n   -> nearby station: CNGR->GNT",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]

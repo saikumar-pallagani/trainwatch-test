@@ -120,6 +120,127 @@
    }
   ]
  },
+ "07232": {
+  "at": 1796109328.6620436,
+  "halts": [
+   {
+    "code": "QLN",
+    "day": 1
+   },
+   {
+    "code": "STKT",
+    "day": 1
+   },
+   {
+    "code": "KPY",
+    "day": 1
+   },
+   {
+    "code": "KYJ",
+    "day": 1
+   },
+   {
+    "code": "MVLK",
+    "day": 1
+   },
+   {
+    "code": "CNGR",
+    "day": 1
+   },
+   {
+    "code": "TRVL",
+    "day": 1
+   },
+   {
+    "code": "CGY",
+    "day": 1
+   },
+   {
+    "code": "KTYM",
+    "day": 1
+   },
+   {
+    "code": "ERN",
+    "day": 1
+   },
+   {
+    "code": "AWY",
+    "day": 1
+   },
+   {
+    "code": "TCR",
+    "day": 1
+   },
+   {
+    "code": "PGT",
+    "day": 1
+   },
+   {
+    "code": "PTJ",
+    "day": 1
+   },
+   {
+    "code": "TUP",
+    "day": 1
+   },
+   {
+    "code": "ED",
+    "day": 1
+   },
+   {
+    "code": "SA",
+    "day": 1
+   },
+   {
+    "code": "JTJ",
+    "day": 1
+   },
+   {
+    "code": "KPD",
+    "day": 1
+   },
+   {
+    "code": "RU",
+    "day": 1
+   },
+   {
+    "code": "GDR",
+    "day": 2
+   },
+   {
+    "code": "NLR",
+    "day": 2
+   },
+   {
+    "code": "OGL",
+    "day": 2
+   },
+   {
+    "code": "CLX",
+    "day": 2
+   },
+   {
+    "code": "BPP",
+    "day": 2
+   },
+   {
+    "code": "TEL",
+    "day": 2
+   },
+   {
+    "code": "BZA",
+    "day": 2
+   },
+   {
+    "code": "GDV",
+    "day": 2
+   },
+   {
+    "code": "MTM",
+    "day": 2
+   }
+  ]
+ },
  "07233": {
   "at": 1795601644.4596257,
   "halts": [
