@@ -385,5 +385,14 @@
   "title": "1 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796093720.7108984,
+  "body": "===== ONWARD =====\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->KTYM dep 18:20\n   SL: 430 seats (FULL GROUP) Rs720, data 2m old\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->CNGR dep 18:20\n   SL: 68 seats (FULL GROUP) Rs730, data 2m old\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->KTYM dep 18:20\n   3A: 50 seats (FULL GROUP) Rs1820, data 1m old\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->KTYM dep 18:20\n   2A: 63 seats (FULL GROUP) Rs2490, data 25m old\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->CNGR dep 18:20\n   2A: 63 seats (FULL GROUP) Rs2520, data 0m old\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->KTYM dep 18:20\n   1A: 14 seats (partial) Rs3890, data 22m old\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->CNGR dep 18:20\n   1A: 14 seats (partial) Rs3940, data 19m old\nFri 18 Dec | 07231 MTM QLN  SPL | MTM->QLN dep 16:30\n   1A: 14 seats (partial) Rs4215, data 16m old\n   -> book MTM->QLN on Fri 18 Dec, change boarding point to BZA, get down at CNGR\n(+1 more on the status page)\n\n===== RETURN =====\nSat 19 Dec | 07234 QLN CCT SPECIAL | CNGR->CCT dep 03:27\n   3A: 5 seats (RAC) Rs2215, data 50m old\n   -> book CNGR->CCT on Sat 19 Dec, get down at BZA\nTue 22 Dec | 08540 QLN CHE SPECIAL | CNGR->RJY dep 03:27\n   3A: 39 seats (RAC) Rs1955, data 45m old\n   -> book CNGR->RJY on Tue 22 Dec, get down at BZA",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
