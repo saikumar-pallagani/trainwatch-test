@@ -412,5 +412,14 @@
   "title": "Seats for all 17",
   "urgent": true,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796119175.3963625,
+  "body": "===== ONWARD =====\nFri 18 Dec | 07231 MTM QLN  SPL | MTM->QLN dep 16:30\n   1A: 14 seats (partial) Rs4215, data 1h old\n   -> book MTM->QLN on Fri 18 Dec, change boarding point to BZA\nFri 18 Dec | 07231 MTM QLN  SPL | BZA->KTYM dep 18:20\n   2A: 5 seats (RAC) Rs2490, data 1h old\nFri 18 Dec | 07231 MTM QLN  SPL | MTM->QLN dep 16:30\n   2A: 10 seats (RAC) Rs2685, data 7m old\n   -> book MTM->QLN on Fri 18 Dec, change boarding point to BZA\nFri 18 Dec | 07231 MTM QLN  SPL | GDV->QLN dep 17:12\n   2A: 5 seats (RAC) Rs2630, data 1h old\n   -> book GDV->QLN on Fri 18 Dec, change boarding point to BZA\n\n===== RETURN =====\nSun 20 Dec | 07232 QLN MTM SPECIAL | CNGR->BZA dep 03:27\n   SL: 326 seats (FULL GROUP) Rs730, data 26m old\nSun 20 Dec | 07232 QLN MTM SPECIAL | CNGR->BZA dep 03:27\n   3A: 65 seats (FULL GROUP) Rs1840, data 1h old\nSun 20 Dec | 07232 QLN MTM SPECIAL | CNGR->BZA dep 03:27\n   2A: 73 seats (FULL GROUP) Rs2520, data 31m old\nSun 20 Dec | 07232 QLN MTM SPECIAL | CNGR->BZA dep 03:27\n   1A: 16 seats (partial) Rs3940, data 31m old\nMon 21 Dec | 07194 QLN HYB SPECIAL | QLN->GNT dep 10:45\n   2A: 2 seats (partial) Rs2630, data 33m old\n   -> nearby station: QLN->GNT\nSat 19 Dec | 07234 QLN CCT SPECIAL | KTYM->BZA dep 04:05\n   3A: 7 seats (RAC) Rs2030, data 1h old\nTue 22 Dec | 08540 QLN CHE SPECIAL | QLN->BZA dep 02:30\n   3A: 55 seats (RAC) Rs1880, data 1h old",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
