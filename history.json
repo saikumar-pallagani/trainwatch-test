@@ -511,5 +511,14 @@
   "title": "4 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796210102.5033367,
+  "body": "===== RETURN =====\nMon 21 Dec | 07194 QLN HYB SPECIAL | QLN->TEL dep 10:55\n   3A: 2 seats (partial) Rs1895, data 2d old\n   -> nearby station: QLN->TEL\nSat 19 Dec | 07234 QLN CCT SPECIAL | CNGR->BZA dep 03:27\n   3A: 14 seats (RAC) Rs2065, data 1h old",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "2 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
  }
 ]
