@@ -595,6 +595,63 @@
    }
   ]
  },
+ "07236": {
+  "at": 1796233173.4792008,
+  "halts": [
+   {
+    "code": "SKZR",
+    "day": 1
+   },
+   {
+    "code": "ASAF",
+    "day": 1
+   },
+   {
+    "code": "BPA",
+    "day": 1
+   },
+   {
+    "code": "MCI",
+    "day": 1
+   },
+   {
+    "code": "RDM",
+    "day": 1
+   },
+   {
+    "code": "PDPL",
+    "day": 1
+   },
+   {
+    "code": "JMKT",
+    "day": 1
+   },
+   {
+    "code": "KZJ",
+    "day": 1
+   },
+   {
+    "code": "ZN",
+    "day": 1
+   },
+   {
+    "code": "BG",
+    "day": 1
+   },
+   {
+    "code": "CHZ",
+    "day": 1
+   },
+   {
+    "code": "SC",
+    "day": 1
+   },
+   {
+    "code": "HYB",
+    "day": 1
+   }
+  ]
+ },
  "08539": {
   "at": 1796210107.5203462,
   "halts": [
