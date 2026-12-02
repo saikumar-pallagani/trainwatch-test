@@ -475,5 +475,14 @@
   "title": "1 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796176509.8050976,
+  "body": "===== RETURN =====\nTue 22 Dec | 08540 QLN CHE SPECIAL | QLN->BZA dep 02:30\n   3A: 65 seats (RAC) Rs1880, data 27m old\nTue 22 Dec | 08540 QLN CHE SPECIAL | QLN->EE dep 02:30\n   3A: 65 seats (RAC) Rs1935, data 28m old\n   -> book QLN->EE on Tue 22 Dec, get down at BZA",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "2 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
  }
 ]
