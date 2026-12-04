@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 05 Dec 2026, 04:11 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 05 Dec 2026, 05:11 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 52 | 05 Dec 04:10 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 52 | 05 Dec 05:10 | 60 min |
 
 ## Notifications sent
 
@@ -244,13 +244,12 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 **Open now: 0**
 
-<details><summary>Waitlist status (39 rows)</summary>
+<details><summary>Waitlist status (36 rows)</summary>
 
 | Date | Train | Segment | Dep | Status |
 |---|---|---|---|---|
-| Tue 15 Dec | 18501 VSKP QLN EXP | BZA→KTYM | 14:25 | SL GNWL 339/WL 135, 3E GNWL 251/WL 130, 3A Regret, 2A Regret |
+| Tue 15 Dec | 18501 VSKP QLN EXP | BZA→CNGR/KTYM | 14:25 | SL GNWL 339/WL 135, 3E GNWL 251/WL 130, 3A Regret, 2A Regret |
 | Tue 15 Dec | 18501 VSKP QLN EXP | BZA→QLN | 14:25 | SL Regret, 3E GNWL 243/WL 125, 3A Regret, 2A Regret |
-| Tue 15 Dec | 18501 VSKP QLN EXP | BZA→CNGR | 14:25 | SL Regret, 3E GNWL 251/WL 130, 3A Regret, 2A Regret |
 | Tue 15 Dec | 22645 AHILYANAGARI EXP | BZA→QLN | 15:30 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
 | Tue 15 Dec | 22504 VIVEK EXPRESS | BZA→CNGR/KTYM/QLN | 21:20 | SL Regret, 3A Regret, 2A Regret |
 | Tue 15 Dec | 12626 KERALA SF EXP | BZA→CNGR/KTYM/QLN | 22:25 | SL Regret, 3E Regret, 3A RLWL49/WL22, 2A Regret |
@@ -269,21 +268,19 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 | Thu 17 Dec | 22504 VIVEK EXPRESS | BZA→CNGR/KTYM/QLN | 21:20 | SL Regret, 3A Regret, 2A Regret |
 | Thu 17 Dec | 12626 KERALA SF EXP | BZA→CNGR/KTYM/QLN | 22:25 | SL RLWL107/WL60, 3E Regret, 3A Regret, 2A RLWL25/WL15 |
 | Fri 18 Dec | 12511 RAPTISAGAR EXP | BZA→QLN | 15:30 | SL Regret, 3A RLWL 57/WL 26, 2A Regret, 1A Regret |
-| Fri 18 Dec | 07231 MTM QLN  SPL | BZA→CNGR | 18:20 | SL GNWL128/WL84, 3A GNWL61/WL23, 2A GNWL16/WL16, 1A GNWL2/WL2 |
-| Fri 18 Dec | 07231 MTM QLN  SPL | BZA→QLN | 18:20 | SL GNWL129/WL85, 3A GNWL61/WL23, 2A GNWL16/WL16, 1A GNWL2/WL2 |
-| Fri 18 Dec | 07231 MTM QLN  SPL | BZA→KTYM | 18:20 | SL GNWL129/WL85, 3A GNWL64/WL26, 2A GNWL16/WL16, 1A GNWL4/WL4 |
+| Fri 18 Dec | 07231 MTM QLN  SPL | BZA→CNGR/QLN | 18:20 | SL GNWL129/WL85, 3A GNWL61/WL23, 2A GNWL16/WL16, 1A GNWL2/WL2 |
+| Fri 18 Dec | 07231 MTM QLN  SPL | BZA→KTYM | 18:20 | SL GNWL129/WL85, 3A GNWL61/WL23, 2A GNWL16/WL16, 1A GNWL4/WL4 |
 | Fri 18 Dec | 22504 VIVEK EXPRESS | BZA→CNGR/KTYM/QLN | 21:20 | SL Regret, 3A Regret, 2A Regret |
 | Fri 18 Dec | 12626 KERALA SF EXP | BZA→QLN | 22:25 | SL RLWL76/WL63, 3E Regret, 3A RLWL58/WL24, 2A Regret |
-| Fri 18 Dec | 12626 KERALA SF EXP | BZA→KTYM | 22:25 | SL Regret, 3E Regret, 3A RLWL58/WL24, 2A Regret |
-| Fri 18 Dec | 12626 KERALA SF EXP | BZA→CNGR | 22:25 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
+| Fri 18 Dec | 12626 KERALA SF EXP | BZA→CNGR/KTYM | 22:25 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
 | Sat 19 Dec | 12644 NZM TVC SF EXP | BZA→QLN | 08:05 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
 | Sat 19 Dec | 12511 RAPTISAGAR EXP | BZA→QLN | 15:30 | SL Regret, 3A Regret, 2A Regret, 1A RLWL 9/WL 3 |
 | Sat 19 Dec | 15608 ARONAI EXPRESS | BZA→CNGR/KTYM/QLN | 20:40 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
 | Sat 19 Dec | 22504 VIVEK EXPRESS | BZA→CNGR/KTYM/QLN | 21:20 | SL Regret, 3A Regret, 2A Regret |
 | Sat 19 Dec | 12626 KERALA SF EXP | BZA→CNGR/KTYM/QLN | 22:25 | SL Regret, 3E Regret, 3A Regret, 2A RLWL32/WL15 |
 | Sun 20 Dec | 22647 KRBA TVCN SF EXP | BZA→CNGR/KTYM/QLN | 15:30 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
+| Sun 20 Dec | 08539 CHE QLN SPL | BZA→KTYM | 18:20 | SL GNWL171/WL137, 3A GNWL153/WL78, 2A GNWL48/WL35 |
 | Sun 20 Dec | 08539 CHE QLN SPL | BZA→CNGR | 18:20 | SL GNWL171/WL137, 3A GNWL153/WL81, 2A GNWL48/WL35 |
-| Sun 20 Dec | 08539 CHE QLN SPL | BZA→KTYM | 18:20 | SL GNWL171/WL138, 3A GNWL153/WL78, 2A GNWL48/WL35 |
 | Sun 20 Dec | 08539 CHE QLN SPL | BZA→QLN | 18:20 | SL GNWL171/WL138, 3A GNWL153/WL78, 2A GNWL49/WL36 |
 | Sun 20 Dec | 22504 VIVEK EXPRESS | BZA→CNGR/KTYM/QLN | 21:20 | SL Regret, 3A Regret, 2A Regret |
 | Sun 20 Dec | 12626 KERALA SF EXP | BZA→CNGR/KTYM/QLN | 22:25 | SL RLWL125/WL64, 3E Regret, 3A Regret, 2A Regret |
@@ -294,14 +291,14 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 | Train | Status | Boards at |
 |---|---|---|
-| 07113 CHZ QLN SPL | SL GNWL153/WL99, 3A GNWL52/WL32, 2A GNWL39/WL20 | CHZ Tue 15 Dec 14:00, KCG Tue 15 Dec 14:55 |
+| 07113 CHZ QLN SPL | SL GNWL153/WL99, 3A GNWL53/WL33, 2A GNWL39/WL20 | CHZ Tue 15 Dec 14:00, KCG Tue 15 Dec 14:55 |
 | 07197 CHZ QLN SPL | SL GNWL210/WL110, 3A GNWL103/WL52, 2A GNWL16/WL13 | CHZ Wed 16 Dec 23:45, GNT Thu 17 Dec 05:40, TEL Thu 17 Dec 06:47 |
 | 07233 CCT QLN SPL | SL GNWL164/WL70, 3A GNWL124/WL61, 2A GNWL43/WL26, 1A GNWL4/WL4 | BZA Thu 17 Dec 12:40, CCT Thu 17 Dec 08:20, EE Thu 17 Dec 11:22, GNT Thu 17 Dec 13:55, RJY Thu 17 Dec 09:32, SLO Thu 17 Dec 08:40, TDD Thu 17 Dec 10:22 |
-| 07231 MTM QLN  SPL | SL GNWL129/WL85, 3A GNWL64/WL26, 2A GNWL16/WL16, 1A GNWL4/WL4 | BZA Fri 18 Dec 18:20, GDV Fri 18 Dec 17:12, MTM Fri 18 Dec 16:30, TEL Fri 18 Dec 18:52 |
+| 07231 MTM QLN  SPL | SL GNWL129/WL85, 3A GNWL61/WL23, 2A GNWL16/WL16, 1A GNWL4/WL4 | BZA Fri 18 Dec 18:20, GDV Fri 18 Dec 17:12, MTM Fri 18 Dec 16:30, TEL Fri 18 Dec 18:52 |
 | 07180 CHZ QLN SPL | SL GNWL192/WL93, 3A GNWL93/WL56, 2A GNWL26/WL18 | CHZ Fri 18 Dec 23:45, GNT Sat 19 Dec 05:40, TEL Sat 19 Dec 06:47 |
 | 07187 HYB QLN SPL | SL GNWL62/WL47, 3A GNWL36/WL7, 2A GNWL15/WL8, 1A GNWL6/WL2 | HYB Fri 18 Dec 09:00 |
 | 07193 HYB QLN SPL | SL GNWL210/WL143, 3A GNWL135/WL62, 2A GNWL40/WL19 | HYB Sat 19 Dec 23:10, SC Sat 19 Dec 23:35, GNT Sun 20 Dec 05:40, TEL Sun 20 Dec 06:47 |
-| 08539 CHE QLN SPL | SL GNWL171/WL138, 3A GNWL153/WL78, 2A GNWL48/WL35 | BZA Sun 20 Dec 18:20, CHE Sun 20 Dec 09:20, EE Sun 20 Dec 16:57, RJY Sun 20 Dec 15:27, SLO Sun 20 Dec 14:42, TEL Sun 20 Dec 18:52 |
+| 08539 CHE QLN SPL | SL GNWL171/WL137, 3A GNWL153/WL78, 2A GNWL48/WL35 | BZA Sun 20 Dec 18:20, CHE Sun 20 Dec 09:20, EE Sun 20 Dec 16:57, RJY Sun 20 Dec 15:27, SLO Sun 20 Dec 14:42, TEL Sun 20 Dec 18:52 |
 | 07195 CHZ QLN SPL | 3A GNWL167/WL91, 2A GNWL44/WL35, 1A GNWL9/WL8 | CHZ Sun 20 Dec 23:45 |
 
 ### Return
@@ -310,46 +307,46 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 | Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |
 |---|---|---|---|---|---|---|---|---|
-| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | SL | **54** (all 17) | ₹830 | 7h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | SL | **54** (all 17) | ₹845 | 6h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | 3A | **217** (all 17) | ₹2065 | 21h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | 3A | **214** (all 17) | ₹2100 | 11h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | 2A | **34** (all 17) | ₹2850 | 27h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | 2A | **34** (all 17) | ₹2900 | 35h | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→BZA | 04:05 | 2A | **44** (all 17) | ₹2795 | 20m | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→BZA | 03:27 | 2A | **44** (all 17) | ₹2850 | 7h | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | QLN→BZA | 02:30 | 2A | **44** (all 17) | ₹2900 | 11h | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM→BZA | 04:05 | 2A | **34** (all 17) | ₹2490 | 3h | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→BZA | 03:27 | 2A | **34** (all 17) | ₹2520 | 17h | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→BZA | 02:30 | 2A | **34** (all 17) | ₹2575 | 7h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | SL | **54** (all 17) | ₹830 | 8h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | SL | **54** (all 17) | ₹845 | 7h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | 3A | **217** (all 17) | ₹2065 | 22h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | 3A | **214** (all 17) | ₹2100 | 12h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | 2A | **34** (all 17) | ₹2850 | 28h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | 2A | **34** (all 17) | ₹2900 | 36h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→BZA | 04:05 | 2A | **44** (all 17) | ₹2795 | 1h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→BZA | 03:27 | 2A | **44** (all 17) | ₹2850 | 8h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | QLN→BZA | 02:30 | 2A | **44** (all 17) | ₹2900 | 12h | direct |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM→BZA | 04:05 | 2A | **34** (all 17) | ₹2490 | 4h | direct |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→BZA | 03:27 | 2A | **34** (all 17) | ₹2520 | 18h | direct |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→BZA | 02:30 | 2A | **34** (all 17) | ₹2575 | 8h | direct |
 | Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→EE | 03:27 | 2A | **89** (all 17) | ₹2900 | 2d | book CNGR->EE on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→CCT | 03:27 | 2A | **87** (all 17) | ₹3065 | 43h | book CNGR->CCT on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→CCT | 03:27 | 2A | **87** (all 17) | ₹3065 | 44h | book CNGR->CCT on Sat 19 Dec, get down at BZA |
 | Sat 19 Dec | 07234 QLN CCT SPECIAL | KPY→BZA | 02:59 | 2A | **84** (all 17) | ₹2875 | 3d | book KPY->BZA on Sat 19 Dec, change boarding point to CNGR |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→TDD | 03:27 | 2A | **72** (all 17) | ₹2960 | 38h | book CNGR->TDD on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→TDD | 04:05 | 2A | **60** (all 17) | ₹2930 | 17h | book KTYM->TDD on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KYJ→BZA | 03:04 | 2A | **49** (all 17) | ₹2850 | 15h | book KYJ->BZA on Sat 19 Dec, change boarding point to CNGR |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→EE | 04:05 | 2A | **44** (all 17) | ₹2875 | 7h | book KTYM->EE on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | QLN→CCT | 02:30 | 2A | **44** (all 17) | ₹3145 | 2h | book QLN->CCT on Sat 19 Dec, change boarding point to KTYM, get down at BZA |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | CGY→BZA | 03:46 | 3A | **36** (all 17) | ₹1820 | 16h | book CGY->BZA on Sun 20 Dec, change boarding point to KTYM |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→GDV | 03:27 | 3A | **36** (all 17) | ₹1880 | 16h | book CNGR->GDV on Sun 20 Dec, get down at BZA |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | KYJ→BZA | 03:04 | 3A | **36** (all 17) | ₹1860 | 15h | book KYJ->BZA on Sun 20 Dec, change boarding point to CNGR |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | KYJ→BZA | 03:04 | 2A | **65** (all 17) | ₹2545 | 35h | book KYJ->BZA on Sun 20 Dec, change boarding point to CNGR |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→MTM | 02:30 | 2A | **33** (all 17) | ₹2685 | 9h | book QLN->MTM on Sun 20 Dec, change boarding point to KTYM, get down at BZA |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | **407** (all 17) | ₹1840 | 5h | nearby station: KTYM->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | **407** (all 17) | ₹1880 | 2h | nearby station: CNGR->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 2A | **20** (all 17) | ₹2520 | 6h | nearby station: KTYM->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 2A | **20** (all 17) | ₹2575 | 11h | nearby station: CNGR->GNT |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→BZA | 04:05 | 1A | 9 | ₹4405 | 20m | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→BZA | 03:27 | 1A | 9 | ₹4500 | 15h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→TDD | 03:27 | 2A | **72** (all 17) | ₹2960 | 39h | book CNGR->TDD on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→TDD | 04:05 | 2A | **60** (all 17) | ₹2930 | 18h | book KTYM->TDD on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KYJ→BZA | 03:04 | 2A | **49** (all 17) | ₹2850 | 16h | book KYJ->BZA on Sat 19 Dec, change boarding point to CNGR |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→EE | 04:05 | 2A | **44** (all 17) | ₹2875 | 8h | book KTYM->EE on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | QLN→CCT | 02:30 | 2A | **44** (all 17) | ₹3145 | 3h | book QLN->CCT on Sat 19 Dec, change boarding point to KTYM, get down at BZA |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | CGY→BZA | 03:46 | 3A | **36** (all 17) | ₹1820 | 17h | book CGY->BZA on Sun 20 Dec, change boarding point to KTYM |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→GDV | 03:27 | 3A | **36** (all 17) | ₹1880 | 17h | book CNGR->GDV on Sun 20 Dec, get down at BZA |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | KYJ→BZA | 03:04 | 3A | **36** (all 17) | ₹1860 | 16h | book KYJ->BZA on Sun 20 Dec, change boarding point to CNGR |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | KYJ→BZA | 03:04 | 2A | **65** (all 17) | ₹2545 | 36h | book KYJ->BZA on Sun 20 Dec, change boarding point to CNGR |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→MTM | 02:30 | 2A | **33** (all 17) | ₹2685 | 10h | book QLN->MTM on Sun 20 Dec, change boarding point to KTYM, get down at BZA |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | **407** (all 17) | ₹1840 | 7m | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | **407** (all 17) | ₹1880 | 3h | nearby station: CNGR->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 2A | **20** (all 17) | ₹2520 | 7h | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 2A | **20** (all 17) | ₹2575 | 12h | nearby station: CNGR->GNT |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→BZA | 04:05 | 1A | 9 | ₹4405 | 1h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→BZA | 03:27 | 1A | 9 | ₹4500 | 16h | direct |
 | Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→BZA | 03:27 | 1A | 16 | ₹3940 | 3d | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM→BZA | 04:05 | 1A | 12 | ₹3890 | 7h | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→BZA | 02:30 | 1A | 12 | ₹4030 | 11h | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→TDD | 04:05 | 1A | 13 | ₹4635 | 17h | book KTYM->TDD on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→CCT | 03:27 | 1A | 13 | ₹4870 | 45h | book CNGR->CCT on Sat 19 Dec, get down at BZA |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM→BZA | 04:05 | 1A | 12 | ₹3890 | 8h | direct |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→BZA | 02:30 | 1A | 12 | ₹4030 | 12h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→TDD | 04:05 | 1A | 13 | ₹4635 | 18h | book KTYM->TDD on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→CCT | 03:27 | 1A | 13 | ₹4870 | 46h | book CNGR->CCT on Sat 19 Dec, get down at BZA |
 | Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→EE | 03:27 | 1A | 13 | ₹4590 | 2d | book CNGR->EE on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→TDD | 03:27 | 1A | 13 | ₹4685 | 35h | book CNGR->TDD on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KYJ→BZA | 03:04 | 1A | 13 | ₹4500 | 15h | book KYJ->BZA on Sat 19 Dec, change boarding point to CNGR |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→EE | 04:05 | 1A | 9 | ₹4540 | 7h | book KTYM->EE on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→TDD | 03:27 | 1A | 13 | ₹4685 | 36h | book CNGR->TDD on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KYJ→BZA | 03:04 | 1A | 13 | ₹4500 | 16h | book KYJ->BZA on Sat 19 Dec, change boarding point to CNGR |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→EE | 04:05 | 1A | 9 | ₹4540 | 8h | book KTYM->EE on Sat 19 Dec, get down at BZA |
 
 …and 12 more.
 
@@ -366,7 +363,7 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 | Thu 17 Dec | 22641 SHALIMAR SF EXP | QLN→BZA | 17:53 | SL PQWL139/WL101, 3E PQWL51/WL44, 3A PQWL131/WL70, 2A PQWL55/WL24 |
 | Thu 17 Dec | 22503 DBRG VIVEK EXP | QLN→BZA | 20:45 | SL Regret, 3A Regret, 2A Regret |
 | Thu 17 Dec | 22503 DBRG VIVEK EXP | CNGR→BZA | 21:36 | SL Regret, 3A Regret, 2A Regret |
-| Thu 17 Dec | 22503 DBRG VIVEK EXP | KTYM→BZA | 22:06 | SL Regret, 3A Regret, 2A Regret |
+| Thu 17 Dec | 22503 DBRG VIVEK EXP | KTYM→BZA | 22:06 | SL PQWL 111/WL 66, 3A Regret, 2A Regret |
 | Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | SL AVAILABLE-0054, 3A AVAILABLE-0214, 2A AVAILABLE-0034 |
 | Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | SL AVAILABLE-0054, 3A AVAILABLE-0217, 2A AVAILABLE-0034 |
 | Fri 18 Dec | 12625 KERALA SF EXP | QLN→BZA | 13:18 | SL GNWL245/WL148, 3E GNWL96/WL60, 3A GNWL191/WL108, 2A Regret |
