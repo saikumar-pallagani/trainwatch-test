@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 05 Dec 2026, 01:23 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 05 Dec 2026, 02:21 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 52 | 05 Dec 01:22 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 52 | 05 Dec 02:20 | 60 min |
 
 ## Notifications sent
 
@@ -308,46 +308,46 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 | Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |
 |---|---|---|---|---|---|---|---|---|
-| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | SL | **54** (all 17) | ₹830 | 4h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | SL | **54** (all 17) | ₹845 | 3h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | 3A | **217** (all 17) | ₹2065 | 18h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | 3A | **214** (all 17) | ₹2100 | 8h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | 2A | **34** (all 17) | ₹2850 | 24h | direct |
-| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | 2A | **34** (all 17) | ₹2900 | 33h | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→BZA | 04:05 | 2A | **49** (all 17) | ₹2795 | 11h | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→BZA | 03:27 | 2A | **44** (all 17) | ₹2850 | 4h | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | QLN→BZA | 02:30 | 2A | **44** (all 17) | ₹2900 | 8h | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM→BZA | 04:05 | 2A | **34** (all 17) | ₹2490 | 35m | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→BZA | 03:27 | 2A | **34** (all 17) | ₹2520 | 14h | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→BZA | 02:30 | 2A | **34** (all 17) | ₹2575 | 5h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | SL | **54** (all 17) | ₹830 | 5h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | SL | **54** (all 17) | ₹845 | 4h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | 3A | **217** (all 17) | ₹2065 | 19h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | 3A | **214** (all 17) | ₹2100 | 9h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | CNGR→BZA | 03:27 | 2A | **34** (all 17) | ₹2850 | 25h | direct |
+| Fri 18 Dec | 07236 QLN NS SPECIAL | QLN→BZA | 02:30 | 2A | **34** (all 17) | ₹2900 | 34h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→BZA | 04:05 | 2A | **49** (all 17) | ₹2795 | 12h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→BZA | 03:27 | 2A | **44** (all 17) | ₹2850 | 5h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | QLN→BZA | 02:30 | 2A | **44** (all 17) | ₹2900 | 9h | direct |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM→BZA | 04:05 | 2A | **34** (all 17) | ₹2490 | 1h | direct |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→BZA | 03:27 | 2A | **34** (all 17) | ₹2520 | 15h | direct |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→BZA | 02:30 | 2A | **34** (all 17) | ₹2575 | 6h | direct |
 | Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→EE | 03:27 | 2A | **89** (all 17) | ₹2900 | 2d | book CNGR->EE on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→CCT | 03:27 | 2A | **87** (all 17) | ₹3065 | 40h | book CNGR->CCT on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→CCT | 03:27 | 2A | **87** (all 17) | ₹3065 | 41h | book CNGR->CCT on Sat 19 Dec, get down at BZA |
 | Sat 19 Dec | 07234 QLN CCT SPECIAL | KPY→BZA | 02:59 | 2A | **84** (all 17) | ₹2875 | 3d | book KPY->BZA on Sat 19 Dec, change boarding point to CNGR |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→TDD | 03:27 | 2A | **72** (all 17) | ₹2960 | 35h | book CNGR->TDD on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→TDD | 04:05 | 2A | **60** (all 17) | ₹2930 | 14h | book KTYM->TDD on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KYJ→BZA | 03:04 | 2A | **49** (all 17) | ₹2850 | 12h | book KYJ->BZA on Sat 19 Dec, change boarding point to CNGR |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→EE | 04:05 | 2A | **44** (all 17) | ₹2875 | 5h | book KTYM->EE on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | QLN→CCT | 02:30 | 2A | **44** (all 17) | ₹3145 | 8m | book QLN->CCT on Sat 19 Dec, change boarding point to KTYM, get down at BZA |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | CGY→BZA | 03:46 | 3A | **36** (all 17) | ₹1820 | 14h | book CGY->BZA on Sun 20 Dec, change boarding point to KTYM |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→GDV | 03:27 | 3A | **36** (all 17) | ₹1880 | 13h | book CNGR->GDV on Sun 20 Dec, get down at BZA |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | KYJ→BZA | 03:04 | 3A | **36** (all 17) | ₹1860 | 12h | book KYJ->BZA on Sun 20 Dec, change boarding point to CNGR |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | KYJ→BZA | 03:04 | 2A | **65** (all 17) | ₹2545 | 33h | book KYJ->BZA on Sun 20 Dec, change boarding point to CNGR |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→MTM | 02:30 | 2A | **33** (all 17) | ₹2685 | 6h | book QLN->MTM on Sun 20 Dec, change boarding point to KTYM, get down at BZA |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | **407** (all 17) | ₹1840 | 2h | nearby station: KTYM->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | **407** (all 17) | ₹1880 | 3h | nearby station: CNGR->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 2A | **20** (all 17) | ₹2520 | 4h | nearby station: KTYM->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 2A | **20** (all 17) | ₹2575 | 8h | nearby station: CNGR->GNT |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→TDD | 03:27 | 2A | **72** (all 17) | ₹2960 | 36h | book CNGR->TDD on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→TDD | 04:05 | 2A | **60** (all 17) | ₹2930 | 15h | book KTYM->TDD on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KYJ→BZA | 03:04 | 2A | **49** (all 17) | ₹2850 | 13h | book KYJ->BZA on Sat 19 Dec, change boarding point to CNGR |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→EE | 04:05 | 2A | **44** (all 17) | ₹2875 | 6h | book KTYM->EE on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | QLN→CCT | 02:30 | 2A | **44** (all 17) | ₹3145 | 1h | book QLN->CCT on Sat 19 Dec, change boarding point to KTYM, get down at BZA |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | CGY→BZA | 03:46 | 3A | **36** (all 17) | ₹1820 | 15h | book CGY->BZA on Sun 20 Dec, change boarding point to KTYM |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→GDV | 03:27 | 3A | **36** (all 17) | ₹1880 | 14h | book CNGR->GDV on Sun 20 Dec, get down at BZA |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | KYJ→BZA | 03:04 | 3A | **36** (all 17) | ₹1860 | 13h | book KYJ->BZA on Sun 20 Dec, change boarding point to CNGR |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | KYJ→BZA | 03:04 | 2A | **65** (all 17) | ₹2545 | 34h | book KYJ->BZA on Sun 20 Dec, change boarding point to CNGR |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→MTM | 02:30 | 2A | **33** (all 17) | ₹2685 | 7h | book QLN->MTM on Sun 20 Dec, change boarding point to KTYM, get down at BZA |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | **407** (all 17) | ₹1840 | 3h | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | **407** (all 17) | ₹1880 | 19m | nearby station: CNGR->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 2A | **20** (all 17) | ₹2520 | 5h | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 2A | **20** (all 17) | ₹2575 | 9h | nearby station: CNGR->GNT |
 | Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→BZA | 04:05 | 1A | 13 | ₹4405 | 2d | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→BZA | 03:27 | 1A | 9 | ₹4500 | 12h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→BZA | 03:27 | 1A | 9 | ₹4500 | 13h | direct |
 | Sun 20 Dec | 07232 QLN MTM SPECIAL | CNGR→BZA | 03:27 | 1A | 16 | ₹3940 | 3d | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM→BZA | 04:05 | 1A | 12 | ₹3890 | 4h | direct |
-| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→BZA | 02:30 | 1A | 12 | ₹4030 | 8h | direct |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→TDD | 04:05 | 1A | 13 | ₹4635 | 14h | book KTYM->TDD on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→CCT | 03:27 | 1A | 13 | ₹4870 | 42h | book CNGR->CCT on Sat 19 Dec, get down at BZA |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM→BZA | 04:05 | 1A | 12 | ₹3890 | 5h | direct |
+| Sun 20 Dec | 07232 QLN MTM SPECIAL | QLN→BZA | 02:30 | 1A | 12 | ₹4030 | 9h | direct |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→TDD | 04:05 | 1A | 13 | ₹4635 | 15h | book KTYM->TDD on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→CCT | 03:27 | 1A | 13 | ₹4870 | 43h | book CNGR->CCT on Sat 19 Dec, get down at BZA |
 | Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→EE | 03:27 | 1A | 13 | ₹4590 | 2d | book CNGR->EE on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→TDD | 03:27 | 1A | 13 | ₹4685 | 32h | book CNGR->TDD on Sat 19 Dec, get down at BZA |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KYJ→BZA | 03:04 | 1A | 13 | ₹4500 | 12h | book KYJ->BZA on Sat 19 Dec, change boarding point to CNGR |
-| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→EE | 04:05 | 1A | 9 | ₹4540 | 5h | book KTYM->EE on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | CNGR→TDD | 03:27 | 1A | 13 | ₹4685 | 33h | book CNGR->TDD on Sat 19 Dec, get down at BZA |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KYJ→BZA | 03:04 | 1A | 13 | ₹4500 | 13h | book KYJ->BZA on Sat 19 Dec, change boarding point to CNGR |
+| Sat 19 Dec | 07234 QLN CCT SPECIAL | KTYM→EE | 04:05 | 1A | 9 | ₹4540 | 6h | book KTYM->EE on Sat 19 Dec, get down at BZA |
 
 …and 12 more.
 
