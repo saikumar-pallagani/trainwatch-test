@@ -943,5 +943,14 @@
   "title": "Seats for all 17",
   "urgent": true,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796549930.6721575,
+  "body": "===== RETURN =====\nMon 21 Dec | 07194 QLN HYB SPECIAL | CNGR->GNT dep 11:50\n   2A: 9 seats (RAC) Rs2575, data 6m old\n   -> nearby station: CNGR->GNT",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "1 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
  }
 ]
