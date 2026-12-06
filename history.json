@@ -916,5 +916,14 @@
   "title": "2 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796535684.562751,
+  "body": "===== RETURN =====\nTue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR->GNT dep 11:46\n   3A: 335 seats (FULL GROUP) Rs1880, data 0m old\n   -> nearby station: CNGR->GNT\nSun 20 Dec | 07232 QLN MTM SPECIAL | QLN->BZA dep 02:30\n   3A: 16 seats (RAC) Rs1880, data 18m old",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
