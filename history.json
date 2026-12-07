@@ -1051,5 +1051,14 @@
   "title": "Seats for all 17",
   "urgent": true,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796634393.100551,
+  "body": "===== RETURN =====\nSat 19 Dec | 07234 QLN CCT SPECIAL | QLN->EE dep 02:30\n   1A: 9 seats (partial) Rs4685, data 59m old\n   -> book QLN->EE on Sat 19 Dec, get down at BZA",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
