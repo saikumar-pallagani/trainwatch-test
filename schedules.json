@@ -121,7 +121,7 @@
   ]
  },
  "07232": {
-  "at": 1796109328.6620436,
+  "at": 1796716574.7740335,
   "halts": [
    {
     "code": "QLN",
@@ -591,6 +591,179 @@
    },
    {
     "code": "CCT",
+    "day": 2
+   }
+  ]
+ },
+ "07235": {
+  "at": 1796716546.6556532,
+  "halts": [
+   {
+    "code": "NS",
+    "day": 1
+   },
+   {
+    "code": "BVRT",
+    "day": 1
+   },
+   {
+    "code": "AKVD",
+    "day": 1
+   },
+   {
+    "code": "KKLR",
+    "day": 1
+   },
+   {
+    "code": "GDV",
+    "day": 1
+   },
+   {
+    "code": "BZA",
+    "day": 1
+   },
+   {
+    "code": "GNT",
+    "day": 1
+   },
+   {
+    "code": "NRT",
+    "day": 1
+   },
+   {
+    "code": "VKN",
+    "day": 1
+   },
+   {
+    "code": "DKD",
+    "day": 1
+   },
+   {
+    "code": "MRK",
+    "day": 1
+   },
+   {
+    "code": "CBM",
+    "day": 1
+   },
+   {
+    "code": "GID",
+    "day": 1
+   },
+   {
+    "code": "DMT",
+    "day": 1
+   },
+   {
+    "code": "NDL",
+    "day": 1
+   },
+   {
+    "code": "BMH",
+    "day": 1
+   },
+   {
+    "code": "DHNE",
+    "day": 1
+   },
+   {
+    "code": "GY",
+    "day": 1
+   },
+   {
+    "code": "ATP",
+    "day": 1
+   },
+   {
+    "code": "DMM",
+    "day": 1
+   },
+   {
+    "code": "KRY",
+    "day": 2
+   },
+   {
+    "code": "MPL",
+    "day": 2
+   },
+   {
+    "code": "PIL",
+    "day": 2
+   },
+   {
+    "code": "PAK",
+    "day": 2
+   },
+   {
+    "code": "CTO",
+    "day": 2
+   },
+   {
+    "code": "KPD",
+    "day": 2
+   },
+   {
+    "code": "JTJ",
+    "day": 2
+   },
+   {
+    "code": "SA",
+    "day": 2
+   },
+   {
+    "code": "ED",
+    "day": 2
+   },
+   {
+    "code": "TUP",
+    "day": 2
+   },
+   {
+    "code": "PTJ",
+    "day": 2
+   },
+   {
+    "code": "PGT",
+    "day": 2
+   },
+   {
+    "code": "TCR",
+    "day": 2
+   },
+   {
+    "code": "AWY",
+    "day": 2
+   },
+   {
+    "code": "ERN",
+    "day": 2
+   },
+   {
+    "code": "KTYM",
+    "day": 2
+   },
+   {
+    "code": "CGY",
+    "day": 2
+   },
+   {
+    "code": "TRVL",
+    "day": 2
+   },
+   {
+    "code": "CNGR",
+    "day": 2
+   },
+   {
+    "code": "MVLK",
+    "day": 2
+   },
+   {
+    "code": "KYJ",
+    "day": 2
+   },
+   {
+    "code": "QLN",
     "day": 2
    }
   ]
