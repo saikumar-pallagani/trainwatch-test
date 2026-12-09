@@ -1213,5 +1213,14 @@
   "title": "4 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796805334.3769815,
+  "body": "===== RETURN =====\nFri 18 Dec | 07236 QLN NS SPECIAL | KTYM->BZA dep 04:05\n   SL: 44 seats (RAC) Rs815, data 23m old\nFri 18 Dec | 07236 QLN NS SPECIAL | QLN->BZA dep 02:30\n   SL: 44 seats (RAC) Rs845, data 6m old",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "2 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
  }
 ]
