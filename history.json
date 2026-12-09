@@ -1240,5 +1240,14 @@
   "title": "Seats for all 17",
   "urgent": true,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1796829892.0337985,
+  "body": "===== RETURN =====\nFri 18 Dec | 07236 QLN NS SPECIAL | CNGR->BZA dep 03:27\n   3A: 191 seats (FULL GROUP) Rs2065, data 12m old\nSat 19 Dec | 07234 QLN CCT SPECIAL | KTYM->CCT dep 04:05\n   1A: 8 seats (partial) Rs4820, data 28m old\n   -> book KTYM->CCT on Sat 19 Dec, get down at BZA\nFri 18 Dec | 07236 QLN NS SPECIAL | KTYM->BZA dep 04:05\n   SL: 70 seats (RAC) Rs815, data 45m old\nFri 18 Dec | 07236 QLN NS SPECIAL | CNGR->BZA dep 03:27\n   SL: 70 seats (RAC) Rs830, data 48m old\nSun 20 Dec | 07232 QLN MTM SPECIAL | CNGR->BZA dep 03:27\n   2A: 3 seats (RAC) Rs2520, data 19m old\nSun 20 Dec | 07232 QLN MTM SPECIAL | QLN->BZA dep 02:30\n   2A: 3 seats (RAC) Rs2575, data 51m old\nSun 20 Dec | 07232 QLN MTM SPECIAL | QLN->MTM dep 02:30\n   2A: 3 seats (RAC) Rs2685, data 50m old\n   -> book QLN->MTM on Sun 20 Dec, change boarding point to KTYM, get down at BZA",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
