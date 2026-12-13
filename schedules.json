@@ -1,4 +1,149 @@
 {
+ "06081": {
+  "at": 1797129949.663935,
+  "halts": [
+   {
+    "code": "TVCN",
+    "day": 1
+   },
+   {
+    "code": "QLN",
+    "day": 1
+   },
+   {
+    "code": "KYJ",
+    "day": 1
+   },
+   {
+    "code": "MVLK",
+    "day": 1
+   },
+   {
+    "code": "CNGR",
+    "day": 1
+   },
+   {
+    "code": "TRVL",
+    "day": 1
+   },
+   {
+    "code": "CGY",
+    "day": 1
+   },
+   {
+    "code": "KTYM",
+    "day": 1
+   },
+   {
+    "code": "ERN",
+    "day": 1
+   },
+   {
+    "code": "AWY",
+    "day": 1
+   },
+   {
+    "code": "TCR",
+    "day": 1
+   },
+   {
+    "code": "PGT",
+    "day": 1
+   },
+   {
+    "code": "PTJ",
+    "day": 1
+   },
+   {
+    "code": "TUP",
+    "day": 1
+   },
+   {
+    "code": "ED",
+    "day": 2
+   },
+   {
+    "code": "SA",
+    "day": 2
+   },
+   {
+    "code": "JTJ",
+    "day": 2
+   },
+   {
+    "code": "KPD",
+    "day": 2
+   },
+   {
+    "code": "TRT",
+    "day": 2
+   },
+   {
+    "code": "RU",
+    "day": 2
+   },
+   {
+    "code": "GDR",
+    "day": 2
+   },
+   {
+    "code": "NLR",
+    "day": 2
+   },
+   {
+    "code": "OGL",
+    "day": 2
+   },
+   {
+    "code": "BZA",
+    "day": 2
+   },
+   {
+    "code": "RJY",
+    "day": 2
+   },
+   {
+    "code": "DVD",
+    "day": 2
+   },
+   {
+    "code": "VZM",
+    "day": 2
+   },
+   {
+    "code": "BAM",
+    "day": 3
+   },
+   {
+    "code": "KUR",
+    "day": 3
+   },
+   {
+    "code": "BBS",
+    "day": 3
+   },
+   {
+    "code": "CTC",
+    "day": 3
+   },
+   {
+    "code": "BHC",
+    "day": 3
+   },
+   {
+    "code": "BLS",
+    "day": 3
+   },
+   {
+    "code": "KGP",
+    "day": 3
+   },
+   {
+    "code": "SRC",
+    "day": 3
+   }
+  ]
+ },
  "07231": {
   "at": 1796638934.277572,
   "halts": [
