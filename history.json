@@ -1573,5 +1573,14 @@
   "title": "Seats for all 17",
   "urgent": true,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1797165947.8814583,
+  "body": "===== RETURN =====\nFri 18 Dec | 06081 TVCN SRC SPECIAL | CNGR->BZA dep 16:10\n   3E: 573 seats (FULL GROUP) Rs1785, data 20m old\nFri 18 Dec | 06081 TVCN SRC SPECIAL | CNGR->BZA dep 16:10\n   3A: 172 seats (FULL GROUP) Rs1880, data 1h old",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
