@@ -1537,5 +1537,14 @@
   "title": "1 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1797144097.6867359,
+  "body": "===== RETURN =====\nFri 18 Dec | 06081 TVCN SRC SPECIAL | TVCN->BZA dep 14:15\n   SL: 45 seats (FULL GROUP) Rs795, data 1h old\n   -> book TVCN->BZA on Fri 18 Dec, change boarding point to QLN\nFri 18 Dec | 06081 TVCN SRC SPECIAL | QLN->DVD dep 15:00\n   SL: 20 seats (FULL GROUP) Rs880, data 31m old\n   -> book QLN->DVD on Fri 18 Dec, get down at BZA\nFri 18 Dec | 06081 TVCN SRC SPECIAL | TVCN->BZA dep 14:15\n   3E: 614 seats (FULL GROUP) Rs1865, data 1h old\n   -> book TVCN->BZA on Fri 18 Dec, change boarding point to QLN\nFri 18 Dec | 06081 TVCN SRC SPECIAL | QLN->SRC dep 15:00\n   3E: 607 seats (FULL GROUP) Rs2595, data 10m old\n   -> book QLN->SRC on Fri 18 Dec, get down at BZA\nFri 18 Dec | 06081 TVCN SRC SPECIAL | TVCN->BZA dep 14:15\n   3A: 239 seats (FULL GROUP) Rs1970, data 1h old\n   -> book TVCN->BZA on Fri 18 Dec, change boarding point to QLN\nFri 18 Dec | 06081 TVCN SRC SPECIAL | QLN->SRC dep 15:00\n   SL: 6 seats (RAC) Rs1095, data 11m old\n   -> book QLN->SRC on Fri 18 Dec, get down at BZA\nMon 21 Dec | 07194 QLN HYB SPECIAL | KTYM->GNT dep 12:42\n   2A: 12 seats (RAC) Rs2520, data 49m old\n   -> nearby station: KTYM->GNT\nMon 21 Dec | 07194 QLN HYB SPECIAL | CNGR->GNT dep 11:50\n   2A: 12 seats (RAC) Rs2575, data 34m old\n   -> nearby station: CNGR->GNT",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
