@@ -1546,5 +1546,14 @@
   "title": "Seats for all 17",
   "urgent": true,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1797151588.7456996,
+  "body": "===== RETURN =====\nFri 18 Dec | 06081 TVCN SRC SPECIAL | QLN->BZA dep 15:00\n   3E: 608 seats (FULL GROUP) Rs1820, data 1h old\nFri 18 Dec | 06081 TVCN SRC SPECIAL | QLN->BZA dep 15:00\n   3A: 221 seats (FULL GROUP) Rs1915, data 1h old\nFri 18 Dec | 06081 TVCN SRC SPECIAL | QLN->BZA dep 15:00\n   SL: 7 seats (RAC) Rs770, data 1h old\nFri 18 Dec | 06081 TVCN SRC SPECIAL | KTYM->DVD dep 16:50\n   SL: 32 seats (RAC) Rs845, data 4m old\n   -> book KTYM->DVD on Fri 18 Dec, get down at BZA\nFri 18 Dec | 06081 TVCN SRC SPECIAL | KTYM->RJY dep 16:50\n   SL: 14 seats (RAC) Rs785, data 50m old\n   -> book KTYM->RJY on Fri 18 Dec, get down at BZA\nFri 18 Dec | 06081 TVCN SRC SPECIAL | KTYM->SRC dep 16:50\n   SL: 14 seats (RAC) Rs1080, data 37m old\n   -> book KTYM->SRC on Fri 18 Dec, get down at BZA",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
