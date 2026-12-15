@@ -1672,5 +1672,14 @@
   "title": "3 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1797327441.1969397,
+  "body": "===== RETURN =====\nTue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM->GNT dep 12:27\n   3A: 91 seats (FULL GROUP) Rs1840, data 49m old\n   -> nearby station: KTYM->GNT",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "Seats for all 17",
+  "urgent": true,
+  "watch": "sabarimala"
  }
 ]
