@@ -1753,5 +1753,14 @@
   "title": "2 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
+ },
+ {
+  "at": 1797441297.845704,
+  "body": "===== RETURN =====\nMon 21 Dec | 07194 QLN HYB SPECIAL | KTYM->GNT dep 12:42\n   2A: 10 seats (RAC) Rs2520, data 17m old\n   -> nearby station: KTYM->GNT",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "1 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
  }
 ]
