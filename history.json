@@ -1,14 +1,5 @@
 [
  {
-  "at": 1795667392.874078,
-  "body": "===== RETURN =====\nTue 22 Dec | 08540 QLN CHE SPECIAL | CNGR->BZA dep 03:27\n   2A: 54 seats (FULL GROUP) Rs2520, data 44m old",
-  "route": "BZA \u2192 KTYM, CNGR, QLN",
-  "sent": true,
-  "title": "Seats for all 17",
-  "urgent": true,
-  "watch": "sabarimala"
- },
- {
   "at": 1795671231.1750915,
   "body": "===== RETURN =====\nSat 19 Dec | 07234 QLN CCT SPECIAL | QLN->BZA dep 02:30\n   3A: 30 seats (FULL GROUP) Rs2100, data 28m old\nTue 22 Dec | 08540 QLN CHE SPECIAL | CNGR->BZA dep 03:27\n   3A: 54 seats (FULL GROUP) Rs1840, data 22m old\nTue 22 Dec | 08540 QLN CHE SPECIAL | QLN->BZA dep 02:30\n   3A: 54 seats (FULL GROUP) Rs1880, data 23m old",
   "route": "BZA \u2192 KTYM, CNGR, QLN",
@@ -1796,6 +1787,15 @@
   "route": "BZA \u2192 KTYM, CNGR, QLN",
   "sent": true,
   "title": "3 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
+ },
+ {
+  "at": 1797506426.8548868,
+  "body": "===== RETURN =====\nFri 18 Dec | 07236 QLN NS SPECIAL | KTYM->BZA dep 04:05\n   3A: 23 seats (RAC) Rs2030, data 2m old\nTue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM->GNT dep 12:27\n   3A: 8 seats (RAC) Rs1840, data 1h old\n   -> nearby station: KTYM->GNT",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "2 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
  }
