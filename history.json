@@ -1,14 +1,5 @@
 [
  {
-  "at": 1795744487.709905,
-  "body": "===== RETURN =====\nSun 20 Dec | 07181 QLN CHZ SPECIAL | KTYM->GNT dep 12:27\n   2A: 8 seats (RAC) Rs2520, data 2m old\n   -> nearby station: KTYM->GNT",
-  "route": "BZA \u2192 KTYM, CNGR, QLN",
-  "sent": true,
-  "title": "1 new seat option(s)",
-  "urgent": false,
-  "watch": "sabarimala"
- },
- {
   "at": 1795751882.4757102,
   "body": "===== ONWARD =====\nNew special trains:\n  07187 HYB QLN SPL\n\n===== RETURN =====\nSat 19 Dec | 07234 QLN CCT SPECIAL | CNGR->CCT dep 03:27\n   1A: 15 seats (partial) Rs4870, data 1h old\n   -> book CNGR->CCT on Sat 19 Dec, get down at BZA",
   "route": "BZA \u2192 KTYM, CNGR, QLN",
@@ -1796,6 +1787,15 @@
   "route": "BZA \u2192 KTYM, CNGR, QLN",
   "sent": true,
   "title": "2 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
+ },
+ {
+  "at": 1797535649.7527199,
+  "body": "===== RETURN =====\nSat 19 Dec | 07234 QLN CCT SPECIAL | QLN->BZA dep 02:30\n   3A: 38 seats (RAC) Rs2100, data 1h old",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "1 new seat option(s)",
   "urgent": false,
   "watch": "sabarimala"
  }
