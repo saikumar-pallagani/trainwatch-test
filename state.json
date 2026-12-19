@@ -33,7 +33,7 @@
    "",
    "| Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |",
    "|---|---|---|---|---|---|---|---|---|",
-   "| Mon 21 Dec | 07194 QLN HYB SPECIAL | KTYM\u2192GNT | 12:42 | 2A | RAC 12 | \u20b92520 | 12h | nearby station: KTYM->GNT |",
+   "| Mon 21 Dec | 07194 QLN HYB SPECIAL | KTYM\u2192GNT | 12:42 | 2A | RAC 12 | \u20b92520 | 13h | nearby station: KTYM->GNT |",
    "",
    "<details><summary>Waitlist status (37 rows)</summary>",
    "",
@@ -54,11 +54,11 @@
    "| Sun 20 Dec | 22503 DBRG VIVEK EXP | CNGR\u2192BZA | 21:36 | SL Regret, 3A Regret, 2A Regret |",
    "| Sun 20 Dec | 22503 DBRG VIVEK EXP | KTYM\u2192BZA | 22:06 | SL Regret, 3A Regret, 2A Regret |",
    "| Mon 21 Dec | 22648 TVCN KRBA SF EXP | QLN\u2192BZA | 07:08 | SL PQWL138/WL54, 3E PQWL53/WL20, 3A PQWL85/WL43, 2A PQWL30/WL10 |",
-   "| Mon 21 Dec | 22648 TVCN KRBA SF EXP | CNGR\u2192BZA | 08:08 | SL PQWL138/WL54, 3E PQWL55/WL17, 3A PQWL86/WL38, 2A PQWL30/WL12 |",
+   "| Mon 21 Dec | 22648 TVCN KRBA SF EXP | CNGR\u2192BZA | 08:08 | SL PQWL138/WL49, 3E PQWL55/WL17, 3A PQWL86/WL38, 2A PQWL30/WL12 |",
    "| Mon 21 Dec | 22648 TVCN KRBA SF EXP | KTYM\u2192BZA | 08:51 | SL PQWL138/WL54, 3E PQWL55/WL20, 3A PQWL86/WL37, 2A PQWL28/WL13 |",
    "| Mon 21 Dec | 12625 KERALA SF EXP | QLN\u2192BZA | 13:18 | SL GNWL235/WL104, 3E GNWL80/WL31, 3A GNWL146/WL65, 2A GNWL62/WL35 |",
-   "| Mon 21 Dec | 12625 KERALA SF EXP | CNGR\u2192BZA | 14:17 | SL GNWL236/WL104, 3E GNWL80/WL31, 3A GNWL146/WL55, 2A GNWL64/WL25 |",
-   "| Mon 21 Dec | 12625 KERALA SF EXP | KTYM\u2192BZA | 15:00 | SL GNWL236/WL104, 3E GNWL80/WL31, 3A GNWL146/WL55, 2A GNWL64/WL25 |",
+   "| Mon 21 Dec | 12625 KERALA SF EXP | CNGR\u2192BZA | 14:17 | SL GNWL236/WL102, 3E GNWL80/WL31, 3A GNWL146/WL55, 2A GNWL64/WL25 |",
+   "| Mon 21 Dec | 12625 KERALA SF EXP | KTYM\u2192BZA | 15:00 | SL GNWL236/WL102, 3E GNWL80/WL31, 3A GNWL146/WL55, 2A GNWL64/WL25 |",
    "| Mon 21 Dec | 22503 DBRG VIVEK EXP | QLN\u2192BZA | 20:45 | SL Regret, 3A Regret, 2A Regret |",
    "| Mon 21 Dec | 22503 DBRG VIVEK EXP | CNGR\u2192BZA | 21:36 | SL PQWL 192/WL 72, 3A Regret, 2A Regret |",
    "| Mon 21 Dec | 22503 DBRG VIVEK EXP | KTYM\u2192BZA | 22:06 | SL PQWL 192/WL 72, 3A Regret, 2A Regret |",
@@ -96,7 +96,7 @@
    "hits": {
     "07194|KTYM|GNT|2026-12-21|2A": 12
    },
-   "last_run": 1797712172.8788414,
+   "last_run": 1797715632.22771,
    "open": 1,
    "searches": 245,
    "specials": [
