@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 20 Dec 2026, 04:27 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 20 Dec 2026, 05:00 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 1 | 20 Dec 03:57 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 1 | 20 Dec 04:55 | 60 min |
 
 ## Notifications sent
 
@@ -198,7 +198,7 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 **Open now: 0**
 
-<details><summary>Waitlist status (7 rows)</summary>
+<details><summary>Waitlist status (8 rows)</summary>
 
 | Date | Train | Segment | Dep | Status |
 |---|---|---|---|---|
@@ -208,7 +208,8 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 | Sun 20 Dec | 08539 CHE QLN SPL | BZA→CNGR/KTYM | 18:20 | SL Regret, 3A Regret, 2A GNWL75/WL28 |
 | Sun 20 Dec | 22504 VIVEK EXPRESS | BZA→CNGR/KTYM/QLN | 21:20 | SL Regret, 3A Regret, 2A Regret |
 | Sun 20 Dec | 12626 KERALA SF EXP | BZA→QLN | 22:25 | SL RLWL150/WL63, 3E RLWL36/WL22, 3A Regret, 2A RLWL43/WL10 |
-| Sun 20 Dec | 12626 KERALA SF EXP | BZA→CNGR/KTYM | 22:25 | SL Regret, 3E Regret, 3A Regret, 2A RLWL43/WL10 |
+| Sun 20 Dec | 12626 KERALA SF EXP | BZA→CNGR | 22:25 | SL Regret, 3E Regret, 3A Regret, 2A RLWL43/WL10 |
+| Sun 20 Dec | 12626 KERALA SF EXP | BZA→KTYM | 22:25 | SL Regret, 3E Regret, 3A Regret, 2A RLWL45/WL12 |
 
 </details>
 
@@ -226,7 +227,7 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 | Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |
 |---|---|---|---|---|---|---|---|---|
-| Mon 21 Dec | 07194 QLN HYB SPECIAL | KTYM→GNT | 12:42 | 2A | RAC 12 | ₹2520 | 14h | nearby station: KTYM->GNT |
+| Mon 21 Dec | 07194 QLN HYB SPECIAL | KTYM→GNT | 12:42 | 2A | RAC 12 | ₹2520 | 15h | nearby station: KTYM->GNT |
 
 <details><summary>Waitlist status (37 rows)</summary>
 
