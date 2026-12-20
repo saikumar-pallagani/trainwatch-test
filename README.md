@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 21 Dec 2026, 02:19 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 21 Dec 2026, 03:04 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 2 | 21 Dec 01:30 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 2 | 21 Dec 02:58 | 60 min |
 
 ## Notifications sent
 
@@ -205,8 +205,8 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 | Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |
 |---|---|---|---|---|---|---|---|---|
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | RAC 129 | ₹1880 | 1h | nearby station: CNGR->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | RAC 52 | ₹1840 | 16m | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | RAC 129 | ₹1880 | 3h | nearby station: CNGR->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | RAC 52 | ₹1840 | 22m | nearby station: KTYM->GNT |
 
 <details><summary>Waitlist status (23 rows)</summary>
 
@@ -224,7 +224,7 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 | Tue 22 Dec | 08540 QLN CHE SPECIAL | QLN→BZA | 02:30 | SL GNWL171/WL89, 3A GNWL78/WL35, 2A GNWL35/WL19 |
 | Tue 22 Dec | 08540 QLN CHE SPECIAL | CNGR→BZA | 03:27 | SL GNWL171/WL89, 3A GNWL86/WL43, 2A GNWL35/WL19 |
 | Tue 22 Dec | 08540 QLN CHE SPECIAL | KTYM→BZA | 04:05 | SL GNWL172/WL84, 3A GNWL75/WL35, 2A GNWL35/WL19 |
-| Tue 22 Dec | 12512 RAPTISAGAR SF EX | QLN→BZA | 07:35 | SL PQWL101/WL50, 3A PQWL98/WL42, 2A PQWL43/WL25, 1A PQWL11/WL5 |
+| Tue 22 Dec | 12512 RAPTISAGAR SF EX | QLN→BZA | 07:35 | SL PQWL101/WL50, 3A PQWL99/WL43, 2A PQWL43/WL25, 1A PQWL11/WL5 |
 | Tue 22 Dec | 12625 KERALA SF EXP | QLN→BZA | 13:18 | SL GNWL185/WL106, 3E GNWL65/WL31, 3A GNWL168/WL80, 2A GNWL79/WL25 |
 | Tue 22 Dec | 12625 KERALA SF EXP | CNGR→BZA | 14:17 | SL GNWL185/WL99, 3E GNWL65/WL31, 3A GNWL168/WL81, 2A GNWL79/WL25 |
 | Tue 22 Dec | 12625 KERALA SF EXP | KTYM→BZA | 15:00 | SL GNWL185/WL99, 3E GNWL65/WL31, 3A GNWL165/WL78, 2A GNWL79/WL25 |
