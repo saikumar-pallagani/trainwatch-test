@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 21 Dec 2026, 08:16 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 21 Dec 2026, 09:12 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 3 | 21 Dec 08:11 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 2 | 21 Dec 09:07 | 60 min |
 
 ## Notifications sent
 
@@ -202,13 +202,12 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 ### Return
 
-**Open now: 3**
+**Open now: 2**
 
 | Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |
 |---|---|---|---|---|---|---|---|---|
-| Mon 21 Dec | 22503 DBRG VIVEK EXP | TVC→BZA | 19:40 | 2A | 1 | ₹2310 | 20m | book TVC->BZA on Mon 21 Dec, change boarding point to KTYM |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | RAC 58 | ₹1840 | 7m | nearby station: KTYM->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | RAC 58 | ₹1880 | 26m | nearby station: CNGR->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | RAC 58 | ₹1840 | 9m | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | RAC 58 | ₹1880 | 1h | nearby station: CNGR->GNT |
 
 <details><summary>Waitlist status (23 rows)</summary>
 
@@ -231,7 +230,7 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 | Tue 22 Dec | 12625 KERALA SF EXP | CNGR→BZA | 14:17 | SL GNWL186/WL100, 3E GNWL65/WL31, 3A GNWL169/WL80, 2A GNWL79/WL25 |
 | Tue 22 Dec | 12625 KERALA SF EXP | KTYM→BZA | 15:00 | SL GNWL186/WL100, 3E GNWL65/WL31, 3A GNWL165/WL78, 2A GNWL79/WL25 |
 | Tue 22 Dec | 12643 TVC NZM SF EXP | QLN→BZA | 15:11 | SL GNWL174/WL75, 3E GNWL54/WL39, 3A GNWL122/WL60, 2A GNWL45/WL18 |
-| Tue 22 Dec | 15607 ARONAI EXPRESS | QLN→BZA | 17:53 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
+| Tue 22 Dec | 15607 ARONAI EXPRESS | QLN→BZA | 17:53 | SL Regret, 3E Regret, 3A Regret, 2A PQWL 57/WL 16 |
 | Tue 22 Dec | 15607 ARONAI EXPRESS | CNGR→BZA | 18:57 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
 | Tue 22 Dec | 15607 ARONAI EXPRESS | KTYM→BZA | 19:45 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
 | Tue 22 Dec | 22503 DBRG VIVEK EXP | QLN→BZA | 20:45 | SL Regret, 3A Regret, 2A Regret |
