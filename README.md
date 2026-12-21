@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 22 Dec 2026, 02:29 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 22 Dec 2026, 03:13 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 4 | 22 Dec 01:51 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 4 | 22 Dec 03:07 | 60 min |
 
 ## Notifications sent
 
@@ -202,10 +202,10 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 | Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |
 |---|---|---|---|---|---|---|---|---|
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | **91** (all 17) | ₹1840 | 2h | nearby station: KTYM->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | 1 | ₹1880 | 2h | nearby station: CNGR->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 2A | 2 | ₹2575 | 3m | nearby station: CNGR->GNT |
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 1A | 4 | ₹4030 | 3h | nearby station: CNGR->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | **91** (all 17) | ₹1840 | 3h | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | 1 | ₹1880 | 3h | nearby station: CNGR->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 2A | 2 | ₹2575 | 1h | nearby station: CNGR->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 1A | 4 | ₹4030 | 56m | nearby station: CNGR->GNT |
 
 <details><summary>Waitlist status (14 rows)</summary>
 
