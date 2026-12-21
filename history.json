@@ -1,14 +1,5 @@
 [
  {
-  "at": 1795963642.554397,
-  "body": "===== RETURN =====\nSat 19 Dec | 07234 QLN CCT SPECIAL | KTYM->BZA dep 04:05\n   3A: 6 seats (partial) Rs2030, data 20m old",
-  "route": "BZA \u2192 KTYM, CNGR, QLN",
-  "sent": true,
-  "title": "1 new seat option(s)",
-  "urgent": false,
-  "watch": "sabarimala"
- },
- {
   "at": 1796014431.758046,
   "body": "===== RETURN =====\nSat 19 Dec | 07234 QLN CCT SPECIAL | KTYM->BZA dep 04:05\n   3A: 2 seats (partial) Rs2030, data 38m old",
   "route": "BZA \u2192 KTYM, CNGR, QLN",
@@ -1793,6 +1784,15 @@
  {
   "at": 1797820893.8339097,
   "body": "===== RETURN =====\nMon 21 Dec | 22503 DBRG VIVEK EXP | TVC->BZA dep 19:40\n   2A: 1 seats (partial) Rs2310, data 20m old\n   -> book TVC->BZA on Mon 21 Dec, change boarding point to KTYM",
+  "route": "BZA \u2192 KTYM, CNGR, QLN",
+  "sent": true,
+  "title": "1 new seat option(s)",
+  "urgent": false,
+  "watch": "sabarimala"
+ },
+ {
+  "at": 1797827748.9557729,
+  "body": "===== RETURN =====\nTue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM->GNT dep 12:27\n   3A: 59 seats (RAC) Rs1840, data 0m old\n   -> nearby station: KTYM->GNT",
   "route": "BZA \u2192 KTYM, CNGR, QLN",
   "sent": true,
   "title": "1 new seat option(s)",
