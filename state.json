@@ -47,11 +47,11 @@
  },
  "watches": {
   "sabarimala": {
-   "errors": 93,
+   "errors": 96,
    "hits": {},
-   "last_run": 1797963130.4695065,
+   "last_run": 1797966574.3844626,
    "open": 0,
-   "searches": 141,
+   "searches": 96,
    "specials": [
     "06081 TVCN SRC SPECIAL",
     "07113 CHZ QLN SPL",
@@ -74,7 +74,7 @@
     "08539 CHE QLN SPL",
     "08540 QLN CHE SPECIAL"
    ],
-   "status": "OK"
+   "status": "Could not reach the data source (https://cttrainsapi.confirmtkt.com/api/v1/trains/search -> HTTP Error 400: Bad Request)"
   }
  }
 }
