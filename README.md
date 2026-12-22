@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 22 Dec 2026, 18:02 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 22 Dec 2026, 19:11 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 0 | 22 Dec 17:56 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 0 | 22 Dec 19:05 | 60 min |
 
 ## Notifications sent
 
