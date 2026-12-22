@@ -1,12 +1,23 @@
 # Train watch
 
-Updated 22 Dec 2026, 07:04 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 22 Dec 2026, 08:00 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 1 | 22 Dec 06:58 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 2 | 22 Dec 07:54 | 60 min |
 
 ## Notifications sent
+
+<details><summary>🔔 <b>1 new seat option(s)</b> — BZA → KTYM, CNGR, QLN (22 Dec 07:54)</summary>
+
+```
+===== RETURN =====
+Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR->GNT dep 11:46
+   3A: 1 seats (partial) Rs1880, data 4m old
+   -> nearby station: CNGR->GNT
+```
+
+</details>
 
 <details><summary>🔔 <b>1 new seat option(s)</b> — BZA → KTYM, CNGR, QLN (22 Dec 05:50)</summary>
 
@@ -170,17 +181,6 @@ Sun 20 Dec | 07232 QLN MTM SPECIAL | KTYM->BZA dep 04:05
 
 </details>
 
-<details><summary>🔔 <b>1 new seat option(s)</b> — BZA → KTYM, CNGR, QLN (19 Dec 09:24)</summary>
-
-```
-===== RETURN =====
-Mon 21 Dec | 07194 QLN HYB SPECIAL | KTYM->GNT dep 12:42
-   2A: 12 seats (RAC) Rs2520, data 1h old
-   -> nearby station: KTYM->GNT
-```
-
-</details>
-
 ## BZA → KTYM, CNGR, QLN
 
 Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL/3E/3A/2A/1A
@@ -198,11 +198,12 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 ### Return
 
-**Open now: 1**
+**Open now: 2**
 
 | Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |
 |---|---|---|---|---|---|---|---|---|
-| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | 1 | ₹1840 | 48m | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM→GNT | 12:27 | 3A | 1 | ₹1840 | 3m | nearby station: KTYM->GNT |
+| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR→GNT | 11:46 | 3A | 1 | ₹1880 | 4m | nearby station: CNGR->GNT |
 
 <details><summary>Waitlist status (14 rows)</summary>
 
@@ -214,7 +215,7 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 | Tue 22 Dec | 12512 RAPTISAGAR SF EX | QLN→BZA | 07:35 | SL Regret, 3A PQWL110/WL48, 2A Regret, 1A Regret |
 | Tue 22 Dec | 12625 KERALA SF EXP | QLN→BZA | 13:18 | SL GNWL186/WL100, 3E GNWL65/WL31, 3A Regret, 2A GNWL79/WL25 |
 | Tue 22 Dec | 12625 KERALA SF EXP | CNGR→BZA | 14:17 | SL GNWL207/WL106, 3E Regret, 3A Regret, 2A Regret |
-| Tue 22 Dec | 12625 KERALA SF EXP | KTYM→BZA | 15:00 | SL GNWL206/WL105, 3E Regret, 3A GNWL174/WL74, 2A GNWL82/WL20 |
+| Tue 22 Dec | 12625 KERALA SF EXP | KTYM→BZA | 15:00 | SL GNWL206/WL105, 3E Regret, 3A GNWL174/WL74, 2A Regret |
 | Tue 22 Dec | 12643 TVC NZM SF EXP | QLN→BZA | 15:11 | SL GNWL185/WL66, 3E GNWL54/WL39, 3A GNWL122/WL60, 2A GNWL46/WL19 |
 | Tue 22 Dec | 15607 ARONAI EXPRESS | QLN→BZA | 17:53 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
 | Tue 22 Dec | 15607 ARONAI EXPRESS | CNGR→BZA | 18:57 | SL Regret, 3E Regret, 3A Regret, 2A Regret |
@@ -229,6 +230,6 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 | Train | Status | Boards at |
 |---|---|---|
-| 08540 QLN CHE SPECIAL | SL NOT AVAILABLE, 3A NOT AVAILABLE, 2A NOT AVAILABLE | CGY Tue 22 Dec 03:46, CNGR Tue 22 Dec 03:27, KTYM Tue 22 Dec 04:05, KYJ Tue 22 Dec 03:04, MVLK Tue 22 Dec 03:13, QLN Tue 22 Dec 02:30, TRVL Tue 22 Dec 03:37 |
-| 07196 QLN CHZ SPECIAL | 3A CURR_AVBL-0001, 2A NOT AVAILABLE, 1A GNWL3/WL3 | KTYM Tue 22 Dec 12:27 |
+| 08540 QLN CHE SPECIAL | SL TRAIN DEPARTED, 3A NOT AVAILABLE, 2A NOT AVAILABLE | CGY Tue 22 Dec 03:46, CNGR Tue 22 Dec 03:27, KTYM Tue 22 Dec 04:05, KYJ Tue 22 Dec 03:04, MVLK Tue 22 Dec 03:13, QLN Tue 22 Dec 02:30, TRVL Tue 22 Dec 03:37 |
+| 07196 QLN CHZ SPECIAL | 3A CURR_AVBL-0001, 2A NOT AVAILABLE, 1A NOT AVAILABLE | CNGR Tue 22 Dec 11:46, KTYM Tue 22 Dec 12:27 |
 
