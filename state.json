@@ -14,11 +14,7 @@
    "",
    "### Return",
    "",
-   "**Open now: 1**",
-   "",
-   "| Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |",
-   "|---|---|---|---|---|---|---|---|---|",
-   "| Tue 22 Dec | 22643 ERS PNBE SF EXP | ERS\u2192BZA | 17:20 | SL | 3 | \u20b9590 | 23m | nearby station: ERS->BZA |",
+   "**Open now: 0**",
    "",
    "<details><summary>Waitlist status (14 rows)</summary>",
    "",
@@ -31,7 +27,7 @@
    "| Tue 22 Dec | 12625 KERALA SF EXP | QLN\u2192BZA | 13:18 | SL GNWL186/WL100, 3E GNWL65/WL31, 3A Regret, 2A GNWL79/WL25 |",
    "| Tue 22 Dec | 12625 KERALA SF EXP | CNGR\u2192BZA | 14:17 | SL GNWL207/WL106, 3E Regret, 3A Regret, 2A Regret |",
    "| Tue 22 Dec | 12625 KERALA SF EXP | KTYM\u2192BZA | 15:00 | SL GNWL206/WL105, 3E Regret, 3A GNWL174/WL74, 2A Regret |",
-   "| Tue 22 Dec | 12643 TVC NZM SF EXP | QLN\u2192BZA | 15:11 | SL GNWL185/WL66, 3E GNWL54/WL39, 3A GNWL122/WL60, 2A GNWL46/WL19 |",
+   "| Tue 22 Dec | 12643 TVC NZM SF EXP | QLN\u2192BZA | 15:11 | SL Regret, 3E Regret, 3A Regret, 2A GNWL46/WL19 |",
    "| Tue 22 Dec | 15607 ARONAI EXPRESS | QLN\u2192BZA | 17:53 | SL Regret, 3E Regret, 3A Regret, 2A Regret |",
    "| Tue 22 Dec | 15607 ARONAI EXPRESS | CNGR\u2192BZA | 18:57 | SL Regret, 3E Regret, 3A Regret, 2A Regret |",
    "| Tue 22 Dec | 15607 ARONAI EXPRESS | KTYM\u2192BZA | 19:45 | SL Regret, 3E Regret, 3A Regret, 2A Regret |",
@@ -52,11 +48,9 @@
  "watches": {
   "sabarimala": {
    "errors": 93,
-   "hits": {
-    "22643|ERS|BZA|2026-12-22|SL": 3
-   },
-   "last_run": 1797909610.0056484,
-   "open": 1,
+   "hits": {},
+   "last_run": 1797915869.9927313,
+   "open": 0,
    "searches": 141,
    "specials": [
     "06081 TVCN SRC SPECIAL",
