@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 22 Dec 2026, 19:55 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 22 Dec 2026, 20:55 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 0 | 22 Dec 19:05 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟢 Running | 0 | 22 Dec 20:49 | 60 min |
 
 ## Notifications sent
 
@@ -205,7 +205,7 @@ Tue 15 Dec to Sun 20 Dec, return Thu 17 Dec to Tue 22 Dec · 17 passengers · SL
 
 | Date | Train | Segment | Dep | Status |
 |---|---|---|---|---|
-| Tue 22 Dec | 08540 QLN CHE SPECIAL | QLN→BZA | 02:30 | SL Regret, 3A Regret, 2A GNWL35/WL19 |
+| Tue 22 Dec | 08540 QLN CHE SPECIAL | QLN→BZA | 02:30 | SL Regret, 3A Regret, 2A Regret |
 | Tue 22 Dec | 08540 QLN CHE SPECIAL | CNGR→BZA | 03:27 | SL Regret, 3A Regret, 2A Regret |
 | Tue 22 Dec | 08540 QLN CHE SPECIAL | KTYM→BZA | 04:05 | SL Regret, 3A Regret, 2A Regret |
 | Tue 22 Dec | 12512 RAPTISAGAR SF EX | QLN→BZA | 07:35 | SL Regret, 3A PQWL110/WL48, 2A Regret, 1A Regret |
