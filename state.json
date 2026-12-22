@@ -14,12 +14,11 @@
    "",
    "### Return",
    "",
-   "**Open now: 2**",
+   "**Open now: 1**",
    "",
    "| Date | Train | Segment | Dep | Class | Seats | Fare | Data age | How |",
    "|---|---|---|---|---|---|---|---|---|",
-   "| Tue 22 Dec | 07196 QLN CHZ SPECIAL | KTYM\u2192GNT | 12:27 | 3A | 1 | \u20b91840 | 3m | nearby station: KTYM->GNT |",
-   "| Tue 22 Dec | 07196 QLN CHZ SPECIAL | CNGR\u2192GNT | 11:46 | 3A | 1 | \u20b91880 | 4m | nearby station: CNGR->GNT |",
+   "| Tue 22 Dec | 22643 ERS PNBE SF EXP | ERS\u2192BZA | 17:20 | SL | 3 | \u20b9590 | 23m | nearby station: ERS->BZA |",
    "",
    "<details><summary>Waitlist status (14 rows)</summary>",
    "",
@@ -42,12 +41,11 @@
    "",
    "</details>",
    "",
-   "**Special trains: 2**",
+   "**Special trains: 1**",
    "",
    "| Train | Status | Boards at |",
    "|---|---|---|",
    "| 08540 QLN CHE SPECIAL | SL TRAIN DEPARTED, 3A NOT AVAILABLE, 2A NOT AVAILABLE | CGY Tue 22 Dec 03:46, CNGR Tue 22 Dec 03:27, KTYM Tue 22 Dec 04:05, KYJ Tue 22 Dec 03:04, MVLK Tue 22 Dec 03:13, QLN Tue 22 Dec 02:30, TRVL Tue 22 Dec 03:37 |",
-   "| 07196 QLN CHZ SPECIAL | 3A CURR_AVBL-0001, 2A NOT AVAILABLE, 1A NOT AVAILABLE | CNGR Tue 22 Dec 11:46, KTYM Tue 22 Dec 12:27 |",
    ""
   ]
  },
@@ -55,11 +53,10 @@
   "sabarimala": {
    "errors": 93,
    "hits": {
-    "07196|CNGR|GNT|2026-12-22|3A": 1,
-    "07196|KTYM|GNT|2026-12-22|3A": 1
+    "22643|ERS|BZA|2026-12-22|SL": 3
    },
-   "last_run": 1797906250.7830927,
-   "open": 2,
+   "last_run": 1797909610.0056484,
+   "open": 1,
    "searches": 141,
    "specials": [
     "06081 TVCN SRC SPECIAL",
