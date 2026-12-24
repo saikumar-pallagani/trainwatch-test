@@ -1,6 +1,6 @@
 # Train watch
 
-Updated 25 Dec 2026, 04:00 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 25 Dec 2026, 04:43 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
