@@ -1,10 +1,10 @@
 # Train watch
 
-Updated 26 Dec 2026, 00:26 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
+Updated 26 Dec 2026, 04:49 IST. Availability is ConfirmTkt's cached copy; confirm on IRCTC before booking.
 
 | Watch | Status | Open options | Last check | Checks every |
 |---|---|---|---|---|
-| **BZA → KTYM, CNGR, QLN** | 🟠 Could not reach the data source (https://cttrainsapi.confirmtkt.com/api/v1/trains/search -> HTTP Error 400: Bad Request) | 0 | 26 Dec 00:20 | 60 min |
+| **BZA → KTYM, CNGR, QLN** | 🟠 Could not reach the data source (https://cttrainsapi.confirmtkt.com/api/v1/trains/search -> HTTP Error 400: Bad Request) | 0 | 26 Dec 04:43 | 60 min |
 
 ## Notifications sent
 
